@@ -56,6 +56,7 @@ You can find the full list [here](Full_List). Breakdown:
 - [Feedbin](https://feedbin.com)
 - [Feedly](https://feedly.com)
 - [Feeder](https://feeder.co)
+- [Follow](https://app.follow.is)
 
 ## Recommendation of App/Client
 - [NetNewsWire](https://netnewswire.com) (Free!)
