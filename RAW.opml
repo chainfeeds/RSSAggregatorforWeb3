@@ -367,6 +367,7 @@
 		<outline text="Blockworks" title="Blockworks" description="" type="rss" version="RSS" htmlUrl="https://blockworks.co/" xmlUrl="https://blockworks.co/feed/"/>
 		<outline text="ChainFeeds Selected (Chinese)" title="ChainFeeds Selected (Chinese)" description="" type="rss" version="RSS" htmlUrl="" xmlUrl="https://www.chainfeeds.xyz/rss"/>
 		<outline text="CoinDesk" title="CoinDesk" description="" type="rss" version="RSS" htmlUrl="https://www.coindesk.com/" xmlUrl="http://feeds.feedburner.com/Coindesk"/>
+		<outline text="Mooncatcher Wire" title="Mooncatcher Wire" description="" type="rss" version="RSS" htmlUrl="https://www.mooncatcherwire.com/blog/" xmlUrl="https://www.mooncatcherwire.com/blog/feed.xml"/>
 		<outline text="Cointelegraph.com News" title="Cointelegraph.com News" description="" type="rss" version="RSS" htmlUrl="https://cointelegraph.com/" xmlUrl="https://cointelegraph.com/rss"/>
 		<outline text="Crunchbase Crypto" title="Crunchbase Crypto" description="" type="rss" version="RSS" htmlUrl="https://news.crunchbase.com/sections/fintech-ecommerce/crypto/" xmlUrl="https://news.crunchbase.com/sections/crypto/feed/"/>
 		<outline text="Crypto Briefing" title="Crypto Briefing" description="" type="rss" version="RSS" htmlUrl="https://cryptobriefing.com/" xmlUrl="https://cryptobriefing.com/feed/"/>
